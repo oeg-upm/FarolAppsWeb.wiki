@@ -51,5 +51,3 @@ http://tomcat.apache.org/tomcat-8.0-doc/config/index.html
 5. Images Folder:  
   Location: src/main/webapp/resources/img/  
   This folder contains all images that the web page use.  
-
-![Google](www.google.es)
