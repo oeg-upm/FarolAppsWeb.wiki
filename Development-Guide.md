@@ -45,9 +45,9 @@ http://tomcat.apache.org/tomcat-8.0-doc/config/index.html
   Location: src/main/webapp/resources/js/form.js  
   This file contains the javascript that the form use for update or create a farol.  
 4. CSS Folder:  
-  Location: src/main/webapp/resources/css/ 
+  Location: src/main/webapp/resources/css/  
   This folder contains the follow important files: styles.css, dropDownMenu.css, animations.css, about.css.
   This files are all created styles for this web page.
 5. Images Folder:  
-  Location: src/main/webapp/resources/img/
+  Location: src/main/webapp/resources/img/  
   This folder contains all images that the web page use.
